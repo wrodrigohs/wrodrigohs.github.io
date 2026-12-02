@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Convite do Casulo</title>
+  <style>
+    :root { --bg: #ffffff; --fg: #1b1b1f; --muted: #5d5e66; --box: #f1f0f5; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #131316; --fg: #e4e1e6; --muted: #a9a8b0; --box: #222226; }
+    }
+    body {
+      margin: 0; padding: 32px 16px; background: var(--bg); color: var(--fg);
+      font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 480px; margin: 0 auto; }
+    h1 { font-size: 24px; margin: 0 0 16px; }
+    p { color: var(--muted); }
+    .code {
+      margin: 24px 0; padding: 16px; border-radius: 12px; background: var(--box);
+      font: 600 28px/1.2 ui-monospace, "Roboto Mono", monospace;
+      letter-spacing: 2px; text-align: center; color: var(--fg);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Você recebeu um convite para o Casulo</h1>
+    <p>Abra o app Casulo, toque em <strong>"Tenho um convite"</strong> e digite o código:</p>
+    <div class="code" id="code">—</div>
+    <p>O convite vale para uma pessoa e expira em 7 dias. Se não funcionar, peça um novo a quem convidou você.</p>
+  </main>
+  <script>
+    // O código vem no link (?c=...). Só é mostrado, nunca enviado a lugar nenhum.
+    var code = new URLSearchParams(location.search).get('c');
+    if (code) document.getElementById('code').textContent = code;
+  </script>
+</body>
+</html>

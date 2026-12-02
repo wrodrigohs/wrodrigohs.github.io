@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.com.aplicativoswr.casulo.dev",
+      "sha256_cert_fingerprints": [
+        "F5:59:2F:BF:8C:96:E1:5A:B5:69:8A:EB:6E:CF:AF:B5:B9:10:A7:0F:A8:C1:B3:23:E7:DA:C1:85:90:D8:63:23"
+      ]
+    }
+  }
+]
