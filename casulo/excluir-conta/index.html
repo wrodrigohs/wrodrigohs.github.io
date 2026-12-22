@@ -3,66 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
   <meta name="referrer" content="no-referrer">
   <title>Excluir a conta do Casulo</title>
+  <!-- Mesmo visual dos e-mails do app (supabase/templates): cores do tema claro. -->
   <style>
-    :root { --bg: #ffffff; --fg: #1b1b1f; --muted: #5d5e66; --box: #f1f0f5; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #131316; --fg: #e4e1e6; --muted: #a9a8b0; --box: #222226; }
-    }
-    body {
-      margin: 0; padding: 32px 16px; background: var(--bg); color: var(--fg);
-      font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    }
-    main { max-width: 560px; margin: 0 auto; }
-    h1 { font-size: 24px; margin: 0 0 8px; }
-    h2 { font-size: 19px; margin: 28px 0 8px; }
-    p, li { color: var(--muted); }
+    body { margin: 0; padding: 32px 16px; background: #ECEFE3; color: #2E342A;
+      font: 16px/1.55 'Segoe UI', Roboto, Arial, sans-serif; }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header { background: #1F2A1B; border-radius: 24px 24px 0 0; padding: 28px 32px 24px; text-align: center; }
+    .brand { font: 800 30px/1.2 'Nunito', 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: .5px; color: #C8EDB3; }
+    .tagline { font-size: 14px; color: #AEB4A7; padding-top: 4px; }
+    main { background: #F9FAF1; border: 1px solid #DFE5D6; border-top: none; border-radius: 0 0 24px 24px; padding: 32px; }
+    h1 { margin: 0 0 12px; font: 700 24px/1.3 'Nunito', 'Segoe UI', Roboto, Arial, sans-serif; }
+    h2 { margin: 32px 0 8px; font: 700 19px/1.3 'Nunito', 'Segoe UI', Roboto, Arial, sans-serif; color: #3B5A2D; }
+    p, li, td { color: #2E342A; }
     li { margin: 4px 0; }
-    .box { margin: 16px 0; padding: 16px; border-radius: 12px; background: var(--box); }
-    a { color: inherit; }
+    a { color: #3B5A2D; }
+    .note { margin: 16px 0; background: #F2F5EA; border-left: 4px solid #476739; border-radius: 12px; padding: 14px 16px; font-size: 15px; }
+    .tw { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 12px 0; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid #DFE5D6; vertical-align: top; }
+    th { background: #C8EDB3; color: #3B5A2D; }
+    th:first-child { border-radius: 12px 0 0 0; } th:last-child { border-radius: 0 12px 0 0; }
+    footer { padding: 20px 32px 0; text-align: center; font-size: 12px; color: #777D71; }
+    @media (max-width: 480px) { main, header { padding-left: 20px; padding-right: 20px; } }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Excluir a conta do Casulo</h1>
-    <p>App <strong>Casulo</strong>, de <strong>Aplicativos WR</strong>.</p>
-
-    <h2>Pelo app (na hora)</h2>
-    <ol>
-      <li>Abra o Casulo e entre na sua conta.</li>
-      <li>Vá em <strong>Configurações → "Apagar minha conta"</strong>.</li>
-      <li>Baixe os seus dados (o app pede antes de apagar).</li>
-      <li>Escreva <strong>APAGAR</strong> e confirme com o bloqueio do celular.</li>
-    </ol>
-    <p>Se você é titular de uma família com outros responsáveis, passe a
-      titularidade a um deles (ou remova os outros) antes.</p>
-
-    <h2>Sem o app</h2>
-    <div class="box">
-      Mande um e-mail para
-      <a href="mailto:oappcasulo@gmail.com?subject=Excluir%20conta">oappcasulo@gmail.com</a>
-      com o assunto <strong>"Excluir conta"</strong>, a partir do e-mail da sua
-      conta. Respondemos em até 15 dias.
-    </div>
-
-    <h2>O que é apagado na hora</h2>
-    <ul>
-      <li>A sua conta, o seu cadastro, a senha, os aparelhos e os avisos.</li>
-      <li>Se você é o único responsável da família: a família inteira — perfis,
-        registros de saúde, vacinas, agenda, documentos, fotos e anexos.</li>
-    </ul>
-
-    <h2>O que fica</h2>
-    <ul>
-      <li>Se a família continua com outros responsáveis, os registros que você
-        fez continuam com eles, sem o seu nome.</li>
-      <li>Uma marca irreversível do CPF (não é o número), para impedir o uso de
-        mais de um código de indicação. Ela não identifica você.</li>
-      <li>Registros técnicos de envio de notificações, sem conteúdo, apagados
-        em até 180 dias.</li>
-    </ul>
-    <p>Não guardamos cópias de segurança dos dados apagados.</p>
-  </main>
+  <div class="wrap">
+    <header>
+      <div class="brand">Casulo</div>
+      <div class="tagline">O lugar seguro da sua família.</div>
+    </header>
+    <main>
+<h1>Excluir a conta do Casulo</h1>
+<p>App <strong>Casulo</strong>, de Wallynson Rodrigo Henrique da Silva.</p>
+<h2>Pelo app (na hora)</h2>
+<ol>
+<li>Abra o Casulo e entre na sua conta.</li>
+<li>Vá em <strong>Configurações → "Apagar minha conta"</strong>.</li>
+<li>Baixe os seus dados (o app pede antes de apagar).</li>
+<li>Escreva <strong>APAGAR</strong> e confirme com o bloqueio do celular.</li>
+</ol>
+<p>Se você é titular de uma família com outros responsáveis, passe a titularidade a um deles (ou remova os outros) antes.</p>
+<h2>Sem o app</h2>
+<div class="note">Mande um e-mail para <a href="mailto:oappcasulo@gmail.com">oappcasulo@gmail.com</a> com o assunto <strong>"Excluir conta"</strong>, a partir do e-mail da sua conta. Respondemos em até 15 dias.</div>
+<h2>O que é apagado na hora</h2>
+<ul>
+<li>A sua conta, o seu cadastro, a senha, os aparelhos e os avisos.</li>
+<li>Se você é o único responsável da família: a família inteira — perfis, registros de saúde, vacinas, agenda, documentos, fotos e anexos.</li>
+</ul>
+<h2>O que fica</h2>
+<ul>
+<li>Se a família continua com outros responsáveis, os registros que você fez continuam com eles, sem o seu nome.</li>
+<li>Uma marca irreversível do CPF (não é o número), para impedir o uso de mais de um código de indicação. Ela não identifica você.</li>
+<li>Registros técnicos de envio de notificações, sem conteúdo, apagados em até 180 dias.</li>
+</ul>
+<p>Não guardamos cópias de segurança dos dados apagados. Mais detalhes na <a href="../privacidade/">política de privacidade</a>.</p>
+    </main>
+    <footer>Casulo · <a href="../privacidade/">Política de privacidade</a></footer>
+  </div>
 </body>
 </html>

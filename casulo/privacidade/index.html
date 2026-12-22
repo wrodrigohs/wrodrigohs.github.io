@@ -3,38 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
   <meta name="referrer" content="no-referrer">
   <title>Política de privacidade do Casulo</title>
+  <!-- Mesmo visual dos e-mails do app (supabase/templates): cores do tema claro. -->
   <style>
-    :root { --bg: #ffffff; --fg: #1b1b1f; --muted: #5d5e66; --box: #f1f0f5; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #131316; --fg: #e4e1e6; --muted: #a9a8b0; --box: #222226; }
-    }
-    body {
-      margin: 0; padding: 32px 16px; background: var(--bg); color: var(--fg);
-      font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    }
-    main { max-width: 720px; margin: 0 auto; }
-    h1 { font-size: 26px; margin: 0 0 8px; }
-    h2 { font-size: 20px; margin: 32px 0 8px; }
-    p, li, td { color: var(--muted); }
-    strong { color: var(--fg); }
+    body { margin: 0; padding: 32px 16px; background: #ECEFE3; color: #2E342A;
+      font: 16px/1.55 'Segoe UI', Roboto, Arial, sans-serif; }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header { background: #1F2A1B; border-radius: 24px 24px 0 0; padding: 28px 32px 24px; text-align: center; }
+    .brand { font: 800 30px/1.2 'Nunito', 'Segoe UI', Roboto, Arial, sans-serif; letter-spacing: .5px; color: #C8EDB3; }
+    .tagline { font-size: 14px; color: #AEB4A7; padding-top: 4px; }
+    main { background: #F9FAF1; border: 1px solid #DFE5D6; border-top: none; border-radius: 0 0 24px 24px; padding: 32px; }
+    h1 { margin: 0 0 12px; font: 700 24px/1.3 'Nunito', 'Segoe UI', Roboto, Arial, sans-serif; }
+    h2 { margin: 32px 0 8px; font: 700 19px/1.3 'Nunito', 'Segoe UI', Roboto, Arial, sans-serif; color: #3B5A2D; }
+    p, li, td { color: #2E342A; }
     li { margin: 4px 0; }
-    a { color: inherit; }
+    a { color: #3B5A2D; }
+    .note { margin: 16px 0; background: #F2F5EA; border-left: 4px solid #476739; border-radius: 12px; padding: 14px 16px; font-size: 15px; }
     .tw { overflow-x: auto; }
-    table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 12px 0; }
-    th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--box); vertical-align: top; }
-    th { background: var(--box); }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 12px 0; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid #DFE5D6; vertical-align: top; }
+    th { background: #C8EDB3; color: #3B5A2D; }
+    th:first-child { border-radius: 12px 0 0 0; } th:last-child { border-radius: 0 12px 0 0; }
+    footer { padding: 20px 32px 0; text-align: center; font-size: 12px; color: #777D71; }
+    @media (max-width: 480px) { main, header { padding-left: 20px; padding-right: 20px; } }
   </style>
 </head>
 <body>
-  <main>
+  <div class="wrap">
+    <header>
+      <div class="brand">Casulo</div>
+      <div class="tagline">O lugar seguro da sua família.</div>
+    </header>
+    <main>
 <h1>Política de privacidade do Casulo</h1>
 <p>Versão: 22 de dezembro de 2026</p>
 <p>O Casulo é um app para pais e responsáveis registrarem e compartilharem a saúde, a rotina e os documentos de cada filho. Esta política explica, em linguagem simples, quais dados o app usa, para quê, com quem eles são compartilhados e como você controla tudo isso.</p>
 <h2>1. Quem cuida dos seus dados</h2>
 <p>O controlador dos dados é Wallynson Rodrigo Henrique da Silva, pessoa física, desenvolvedor do Casulo.</p>
-<p>Encarregado pelo tratamento de dados pessoais: Wallynson Rodrigo Henrique da Silva, pelo e-mail <a href="mailto:oappcasulo@gmail.com.">oappcasulo@gmail.com.</a></p>
+<p>Encarregado pelo tratamento de dados pessoais: Wallynson Rodrigo Henrique da Silva, pelo e-mail <a href="mailto:oappcasulo@gmail.com">oappcasulo@gmail.com</a>.</p>
 <h2>2. Que dados usamos</h2>
 <p><strong>Seu cadastro</strong></p>
 <ul>
@@ -144,6 +152,8 @@
 <p>Quando esta política mudar, o app mostra a nova versão e pede um novo aceite antes de continuar. A versão em vigor fica sempre em Configurações → Termos e privacidade.</p>
 <h2>11. Contato</h2>
 <p><a href="mailto:oappcasulo@gmail.com">oappcasulo@gmail.com</a> · Wallynson Rodrigo Henrique da Silva</p>
-  </main>
+    </main>
+    <footer>Casulo · <a href="../excluir-conta/">Excluir a conta</a></footer>
+  </div>
 </body>
 </html>
